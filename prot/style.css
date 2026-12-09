@@ -2587,3 +2587,4 @@ body::before{content:"";position:fixed;inset:-20% -10% auto -10%;height:70vh;poi
 .section-title::after{background-size:200% auto;animation:heroGradient 5s ease-in-out infinite alternate}
 @media(max-width:640px){html{scroll-padding-top:76px}.hero-buttons{flex-wrap:wrap}.btn{min-height:48px}.project-card:hover,.feature-card:hover,.skill-category:hover,.experience-card:hover,.stat-card:hover{transform:translateY(-4px)}}
 @media(prefers-reduced-motion:reduce){body::before,.hero h1,.section-title::after{animation:none!important}.reveal{filter:none!important}.project-card:hover,.feature-card:hover,.skill-category:hover,.experience-card:hover,.stat-card:hover,.project-card:hover img{transform:none!important}}
+:root{--primary:var(--accent-primary);--secondary:var(--accent-secondary)}
