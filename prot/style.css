@@ -2635,3 +2635,13 @@ input::placeholder,textarea::placeholder{color:#9FC9B8!important;opacity:1}
 .btn-icon:hover{color:#041F18!important;background:#54F0B2!important}
 @media(max-width:640px){.devpilot-visual{height:170px}.project-actions{flex-direction:column}.project-action{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project-card:hover,.feature-card:hover,.skill-category:hover,.experience-card:hover,.stat-card:hover,.project-action:hover,.btn-primary:hover{transform:none!important}}
+.experience-card::before,.project-image::after{display:none!important;content:none!important}
+.feature-tech span{background:#0D382B!important;color:#E6FFF4!important;border:1px solid rgba(84,240,178,.22)}
+.edu-info .year{background:#54F0B2!important;color:#041F18!important}
+.icon-box{background:rgba(84,240,178,.12)!important;color:#54F0B2!important}
+.timeline-dot,.timeline-dot.achievement{background:#54F0B2!important;box-shadow:0 0 0 4px rgba(84,240,178,.18)!important}
+.hero-profile-img{border-color:#54F0B2!important;box-shadow:0 24px 48px rgba(0,0,0,.45)!important;filter:none!important;opacity:1!important}
+.back-to-top{background:#54F0B2!important;color:#041F18!important}
+.mobile-menu-overlay{backdrop-filter:none!important;background:#06281F!important}
+.hero-subtitle,.hero-desc,.project-desc,.timeline-date{color:#C9EADD!important;opacity:1!important}
+.hero-subtitle{color:#54F0B2!important;font-weight:700}
