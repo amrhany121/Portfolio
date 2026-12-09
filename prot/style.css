@@ -2588,3 +2588,50 @@ body::before{content:"";position:fixed;inset:-20% -10% auto -10%;height:70vh;poi
 @media(max-width:640px){html{scroll-padding-top:76px}.hero-buttons{flex-wrap:wrap}.btn{min-height:48px}.project-card:hover,.feature-card:hover,.skill-category:hover,.experience-card:hover,.stat-card:hover{transform:translateY(-4px)}}
 @media(prefers-reduced-motion:reduce){body::before,.hero h1,.section-title::after{animation:none!important}.reveal{filter:none!important}.project-card:hover,.feature-card:hover,.skill-category:hover,.experience-card:hover,.stat-card:hover,.project-card:hover img{transform:none!important}}
 :root{--primary:var(--accent-primary);--secondary:var(--accent-secondary)}
+
+/* Premium crisp theme: deep green + mint. No faded/blur reveal. */
+:root{--bg-color:#041F18;--bg-secondary:#06281F;--bg-card:#0A2E24;--border-color:rgba(84,240,178,.18);--accent-primary:#54F0B2;--accent-secondary:#1DBF8F;--accent-purple:#54F0B2;--accent-gradient:linear-gradient(135deg,#54F0B2,#1DBF8F);--text-main:#FFFFFF;--text-muted:#C9EAD D;--primary:#54F0B2;--secondary:#1DBF8F}
+:root{--text-muted:#C9EADD}
+html{scroll-behavior:smooth}
+body{background:#041F18!important;color:#EAF7F0!important;opacity:1!important}
+body::before,.bg-grid,.glass-card::after,.btn::before,.btn-primary::after{display:none!important;content:none!important;animation:none!important}
+.reveal,.section-title,.hero-content.reveal,.hero-visual.reveal,.about-stats .stat-card,.features-grid .feature-card,.skills-container .skill-category,.projects-grid .project-card,.experience-grid .experience-card,.timeline .timeline-item,.skill-tags span,.achievement-card,.cert-card,.contact-card{opacity:1!important;transform:none!important;filter:none!important;animation:none!important}
+h1,h2,h3,h4,.section-title,.hero h1,.hero-title{color:#FFFFFF!important;opacity:1!important}
+.hero h1,.hero-title{background:none!important;-webkit-text-fill-color:#FFFFFF!important;animation:none!important;letter-spacing:-.03em}
+p,.hero-description,.section-subtitle,.about-text p,.feature-card p,.project-description,.devpilot-card p,.timeline-content p,.experience-card p{color:#C9EADD!important;opacity:1!important}
+.section-title::after{width:72px!important;background:#54F0B2!important;animation:none!important}
+::selection{background:#54F0B2;color:#041F18}
+.navbar{background:rgba(4,31,24,.96)!important;backdrop-filter:none!important;border-bottom:1px solid rgba(84,240,178,.16)}
+.logo,.nav-link:hover,.nav-link.active{color:#54F0B2!important}
+.nav-link{color:#EAF7F0!important}
+.nav-links a::after{background:#54F0B2!important}
+.glass-card,.project-card,.feature-card,.skill-category,.experience-card,.stat-card,.timeline-content,.contact-info-card,.contact-form,.achievement-card,.cert-card{background:#0A2E24!important;backdrop-filter:none!important;border:1px solid rgba(84,240,178,.16)!important;box-shadow:0 18px 40px rgba(0,0,0,.35)!important;opacity:1!important}
+.project-card,.feature-card,.skill-category,.experience-card,.stat-card{transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease!important}
+.project-card:hover,.feature-card:hover,.skill-category:hover,.experience-card:hover,.stat-card:hover{transform:translateY(-6px)!important;border-color:rgba(84,240,178,.45)!important;box-shadow:0 24px 48px rgba(0,0,0,.45)!important}
+.project-card img{filter:none!important;opacity:1!important}
+.project-card:hover img{transform:none!important;filter:none!important}
+.btn-primary{background:#54F0B2!important;color:#041F18!important;font-weight:700;box-shadow:0 12px 28px rgba(84,240,178,.22)!important}
+.btn-primary:hover{background:#7CF5C4!important;color:#041F18!important;transform:translateY(-2px)}
+.btn-outline,.btn-secondary{border:1px solid rgba(84,240,178,.55)!important;color:#EAF7F0!important;background:transparent!important}
+.btn-outline:hover,.btn-secondary:hover{background:rgba(84,240,178,.12)!important;color:#FFFFFF!important}
+.feature-icon,.project-icon,.skill-category h3 i,.contact-icon,.stat-icon{background:rgba(84,240,178,.12)!important;color:#54F0B2!important;border:1px solid rgba(84,240,178,.25)}
+.skill-tags span,.project-tech span{background:#0D382B!important;color:#E6FFF4!important;border:1px solid rgba(84,240,178,.22)!important;opacity:1!important;transform:none!important}
+.project-highlights li,.project-features li{color:#C9EADD!important}
+.project-highlights i,.project-features i{color:#54F0B2!important}
+input,textarea,select{background:#06281F!important;color:#FFFFFF!important;border:1px solid rgba(84,240,178,.25)!important}
+input::placeholder,textarea::placeholder{color:#9FC9B8!important;opacity:1}
+.float-el{animation:none!important;backdrop-filter:none!important;background:#0A2E24!important;border:1px solid rgba(84,240,178,.25)!important;color:#EAF7F0!important}
+.scroll-progress{background:#54F0B2!important}
+.devpilot-visual{height:200px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:linear-gradient(135deg,#0A3D2C,#041F18);border-bottom:1px solid rgba(84,240,178,.25);opacity:1!important;filter:none!important}
+.devpilot-mark{width:72px;height:72px;border-radius:20px;display:flex;align-items:center;justify-content:center;background:#54F0B2;color:#041F18;font-size:34px;box-shadow:0 16px 32px rgba(0,0,0,.35)}
+.devpilot-visual-text{display:flex;flex-direction:column;align-items:center;gap:2px}
+.devpilot-visual-text strong{color:#FFFFFF;font-size:26px;letter-spacing:-.02em}
+.devpilot-visual-text span{color:#54F0B2;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.devpilot-card h3{color:#FFFFFF!important;font-size:24px;margin:14px 0 8px}
+.project-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.project-action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid rgba(84,240,178,.55);color:#54F0B2!important;font-weight:700;text-decoration:none;transition:background .25s ease,color .25s ease,transform .25s ease}
+.project-action:hover{background:#54F0B2;color:#041F18!important;transform:translateY(-2px)}
+.btn-icon{color:#EAF7F0!important;border:1px solid rgba(84,240,178,.3)!important;background:#0D382B!important}
+.btn-icon:hover{color:#041F18!important;background:#54F0B2!important}
+@media(max-width:640px){.devpilot-visual{height:170px}.project-actions{flex-direction:column}.project-action{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project-card:hover,.feature-card:hover,.skill-category:hover,.experience-card:hover,.stat-card:hover,.project-action:hover,.btn-primary:hover{transform:none!important}}
