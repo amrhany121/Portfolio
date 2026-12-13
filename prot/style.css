@@ -2780,3 +2780,38 @@ a{color:#8FD0B2}
 .devpilot-mark{background:#8FD0B2!important;color:#14241E!important}
 .devpilot-chips span{background:#21382F!important;border:1px solid #8FD0B2!important}
 .certificate-image{border:1px solid #8FD0B2!important}
+
+/* Specified palette: #0A0F0D / #059669 / #34D399 / #F0FDF4 / #9CA3AF */
+:root{--bg:#0A0F0D;--bg-alt:#0E1713;--card:#101A16;--card-2:#16241E;--accent:#34D399;--accent-2:#059669;--ink:#F0FDF4;--text:#F0FDF4;--muted:#9CA3AF;--line:rgba(5,150,105,.28);--primary:#059669;--secondary:#34D399;--dark:#0A0F0D;--dark-light:#101A16;--dark-lighter:#16241E;--light:#F0FDF4;--gray:#9CA3AF;--gray-light:#F0FDF4;--border:rgba(5,150,105,.28);--bg-color:#0A0F0D;--bg-secondary:#0E1713;--bg-card:#101A16;--border-color:rgba(5,150,105,.28);--accent-primary:#059669;--accent-secondary:#34D399;--accent-purple:#34D399;--text-main:#F0FDF4;--text-muted:#9CA3AF;--accent-gradient:linear-gradient(135deg,#059669,#34D399)}
+html,body{background:#0A0F0D!important;color:#F0FDF4!important}
+body p,.hero-description,.section-subtitle,.about-text p,.feature-card p,.hero-desc,.project-highlights li,.project-features li{color:#F0FDF4!important}
+h1,h2,h3,h4,.section-title,.hero-title,.devpilot-visual-text strong{color:#F0FDF4!important}
+.bg-alt,section,.footer,.mobile-menu-overlay{background:#0A0F0D!important}
+.bg-grid{background-image:linear-gradient(rgba(52,211,153,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(52,211,153,.05) 1px,transparent 1px)!important}
+::selection{background:#34D399;color:#0A0F0D}
+::-webkit-scrollbar-track{background:#0A0F0D}::-webkit-scrollbar-thumb{background:rgba(5,150,105,.45)}
+.navbar{background:rgba(10,15,13,.97)!important;border-bottom:1px solid rgba(5,150,105,.28)!important}
+.logo,.nav-link:hover,.nav-link.active,.greeting,.hero-subtitle,.section-label,.timeline-date,.float-el i,.project-highlights i,.project-features i,.devpilot-visual-text>span,.highlight,.gradient-text{color:#34D399!important;-webkit-text-fill-color:#34D399!important}
+.nav-link,.skill-tags span,.project-tech span,.feature-tech span,.devpilot-chips span{color:#F0FDF4!important}
+.nav-links a::after,.section-title::after,.scroll-progress{background:#34D399!important}
+.glass-card,.project-card,.feature-card,.skill-category,.experience-card,.stat-card,.timeline-content,.timeline-item,.contact-card,.about-card{background:#101A16!important;border:1px solid rgba(5,150,105,.28)!important;box-shadow:0 16px 36px rgba(0,0,0,.35)!important}
+.project-card:hover,.feature-card:hover,.skill-category:hover,.experience-card:hover,.stat-card:hover{border-color:#34D399!important;background:#13211B!important}
+.btn-primary,.back-to-top{background:#059669!important;color:#F0FDF4!important;box-shadow:0 10px 24px rgba(5,150,105,.28)!important}
+.btn-primary:hover,.back-to-top:hover{background:#34D399!important;color:#0A0F0D!important}
+.btn-outline,.btn-secondary,.project-action{border:1px solid #059669!important;color:#F0FDF4!important;background:#16241E!important}
+.btn-outline:hover,.btn-secondary:hover,.project-action:hover,.btn-icon:hover{background:#059669!important;color:#F0FDF4!important}
+.feature-icon,.project-icon,.skill-category h3 i,.contact-icon,.stat-icon,.icon-box{background:#16241E!important;color:#34D399!important;border:1px solid rgba(5,150,105,.28)!important}
+.skill-tags span,.project-tech span,.feature-tech span,.btn-icon{background:#16241E!important;border:1px solid rgba(5,150,105,.28)!important}
+.btn-icon{color:#F0FDF4!important}
+.timeline-dot,.timeline-dot.achievement{background:#059669!important;box-shadow:0 0 0 4px rgba(52,211,153,.16)!important}
+.edu-info .year{background:#059669!important;color:#F0FDF4!important}
+input,textarea,select{background:#0E1713!important;color:#F0FDF4!important;border:1px solid rgba(5,150,105,.28)!important}
+input::placeholder,textarea::placeholder{color:#9CA3AF!important}
+a{color:#34D399}
+.hero-image-wrapper,.hero-image-container{border:3px solid #34D399!important;background:#101A16!important;box-shadow:0 24px 50px rgba(0,0,0,.45)!important}
+.float-el{background:#101A16!important;border:1px solid rgba(5,150,105,.45)!important;color:#F0FDF4!important;box-shadow:0 10px 24px rgba(0,0,0,.4)!important}
+.project-image{background:#0E1713!important}
+.devpilot-visual{background:linear-gradient(135deg,#16241E 0%,#0A0F0D 58%,rgba(5,150,105,.35) 100%)!important;border-bottom:3px solid #059669!important}
+.devpilot-mark{background:#059669!important;color:#F0FDF4!important}
+.devpilot-chips span{background:#101A16!important;border:1px solid rgba(5,150,105,.45)!important}
+.certificate-image{border:1px solid rgba(5,150,105,.45)!important}
